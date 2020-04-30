@@ -2,9 +2,9 @@
 
 For now it is focusing on DevSecOps on the CFN and Infrastructure front. Going forward, we will add tabs and subchapters. It could start with this, and then add notes on the App Development side as well. Most DevSecOps workshops are quite narrow in focus. Being part of the DevOps Immersion Day, we want to cover more content, and each customer can focus on the bits more of interest to them.
 
-With the approach of shifting left, we are recommending IaC to be a part of Code Repository. Thus code repos will have Application code, IaC, Configs, and is a single source of truth. This would lead / compel us to have mechanisms in Pipeline to ensure the CFN’s used for Deployment, go through the process of linting / security checks. May be in a separate pipeline than the pipeline deploying Appln code, if the pipeline is posting the qualified CFN’s into Service Catalog. If the deployments not happening via pipelines, then may need a separate pipeline to process CFN linting, but need to have mechanisms to ensure the CFN’s utilized across orgs are automatically scanned for vulnerabilities.
- 
-That being said, we need to cover the topic broadly & highlight the different use-cases. Thus the workshop procedure may pursue 1 approach, but theoretically, would be good to mention the other approaches so that a reader gets a broad knowledge. We don’t need to boil the ocean, but list the important considerations.
+With the approach of shifting left, we are recommending IaC to be a part of Code Repository. Thus code repositories will have Application code, IaC, Configs, and act as a single source of truth. This leads us to have mechanisms in the Pipeline to ensure the CFN’s used for Deployment go through the process of linting and security checks. 
+
+That being said, we want to cover the topic broadly & highlight the different use-cases. The workshop procedure may pursue 1 approach, but theoretically, we want to mention the other approaches so that a reader gets a broad knowledge. We don’t need to boil the ocean, but list the important considerations.
 
 
 ## Why is Wordpress used?
