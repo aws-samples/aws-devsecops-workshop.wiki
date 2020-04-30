@@ -21,6 +21,6 @@ The example to run through during the workshop is deploying Wordpress to a singl
 
 
 # Current Resources
-The templates are available and have been open sourced: `https://github.com/aws-samples/aws-devsecops-workshop-code`
+The templates are available and have been open sourced: https://github.com/aws-samples/aws-devsecops-workshop-code
 
-The Hugo workshop built so far is available here: `http://aws-devsecops-workshop.s3-website-eu-west-1.amazonaws.com/`
+The Hugo workshop built so far is available here: http://aws-devsecops-workshop.s3-website-eu-west-1.amazonaws.com/
